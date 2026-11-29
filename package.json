@@ -1,0 +1,11 @@
+{
+  "name": "claude-village",
+  "version": "1.0.0",
+  "description": "Claude Code 작업 시각화 배경화면",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "author": "Kim Jihwan",
+  "license": "MIT"
+}

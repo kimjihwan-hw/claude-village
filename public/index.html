@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클로드 마을</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #8FC46F; }
+  body.village { overflow: hidden; cursor: none; user-select: none; }
+  body.village canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+  canvas { image-rendering: pixelated; image-rendering: crisp-edges; }
+  body.gallery { background: #FFFDF6; font-family: "Malgun Gothic", sans-serif; color: #3B2A20; }
+  .ghead { padding: 10px 14px; font-size: 14px; }
+</style>
+</head>
+<body>
+<script src="js/pixel.js"></script>
+<script src="js/art-characters.js"></script>
+<script src="js/art-props.js"></script>
+<script src="js/anims.js"></script>
+<script src="js/sprite-builder.js"></script>
+<script src="js/sprite-runtime.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/village-map.js"></script>
+<script src="js/village-rules.js"></script>
+<script src="js/village.js"></script>
+<script src="js/demo.js"></script>
+<script>
+  const q = new URLSearchParams(location.search);
+  if (q.get('gallery')) CV.startGallery();
+  else {
+    document.body.classList.add('village');
+    if (CV.startVillage) CV.startVillage({ demo: q.get('demo') === '1' });
+    else document.body.innerHTML = '<p style="font:16px Malgun Gothic;padding:20px">마을 화면은 2단계에서 만들어요. 지금은 ?gallery=1 로 열어 주세요.</p>';
+  }
+</script>
+</body>
+</html>

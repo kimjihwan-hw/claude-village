@@ -1,0 +1,8 @@
+node_modules/
+*.log
+*.tmp
+.env
+.vscode/
+.idea/
+PROGRESS.md
+영상만들기*.bat
