@@ -1,6 +1,8 @@
 # Claude Village
 
 **Claude Code의 작업 상태를 픽셀 마을 캐릭터의 이동으로 보여 주는 데스크톱 배경화면입니다.**
+
+
 클로드 코드를 활용해 제작한 ai결과물입니다.
 
 ![Screenshot](screenshot.png)
